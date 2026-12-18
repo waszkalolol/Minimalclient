@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "minimalclient",
+  "version": "${version}",
+  "name": "MinimalClient",
+  "description": "Minimalistyczne GUI i narzędzia budowania dla Minecraft 1.21.4.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.minimalclient.MinimalClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
